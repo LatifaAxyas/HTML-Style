@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Penjelasan Versi HTML</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif; 
+                background-color: #f4f4f4; 
+                color: #333; 
+                margin: 0;
+                padding: 20px; 
+            }
+
+            .main-content {
+                max-width: 900px;
+                margin: 0 auto; 
+                background-color: #fff;
+                padding: 20px 40px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+                border-radius: 8px; 
+            }
+
+            h2 {
+                text-align: center;
+                color: #0056b3; 
+                border-bottom: 2px solid #0056b3;
+                padding-bottom: 10px;
+                margin-bottom: 30px;
+            }
+
+            ol {
+                list-style-type: none; 
+                padding: 0;
+            }
+
+            ol li {
+                margin-bottom: 30px;
+                border: 1px solid #ddd;
+                padding: 15px;
+                border-radius: 6px;
+                background-color: #fcfcfc;
+            }
+
+            ol li h2 {
+                color: #28a745; 
+                font-size: 1.5em;
+                margin-top: 0;
+                margin-bottom: 10px;
+                border-bottom: none; 
+                text-align: left;
+            }
+
+            ul {
+                list-style: square; 
+                margin-left: 20px;
+                padding-left: 0;
+            }
+            
+            ul li {
+                border: none; 
+                padding: 5px 0;
+                margin-bottom: 0;
+                background-color: transparent;
+                font-size: 0.95em;
+            }
+
+        </style>
+    </head>
+    <body>
+        
+        <div class="main-content">
+            <h2>KELEBIHAN DAN KEKURANGAN SETIAP VERSI</h2>
+            
+            <ol>
+                <li>
+                    <h2 id="html10">Era Awal : HTML 1.0 (1991)</h2>
+                    <h4> Kelebihan Utama</h4>
+                    <ul>
+                        <li>Sangat Sederhana dan Ringan: Hanya mendukung elemen struktural dasar seperti heading, paragraf, dan daftar</li>
+                        <li>Memperkenalkan Konsep Hypertext: Murni memperkenalkan konsep tautan yang menjadi tulang punggung navigasi World Wide Web</li>
+                    </ul>
+                    <h4> Kekurangan Krusial</h4>
+                    <ul>
+                        <li>Fungsi Sangat Terbatas: Tidak ada dukungan multimedia (gambar, audio, video)</li>
+                        <li>Kurangnya Standarisasi: Kompatibilitas antar browser awal sering bermasalah karena tidak adanya standar formal.</li>
+                        <li>Tidak Cocok untuk Tampilan: Sama sekali tidak memiliki fitur untuk mengatur tata letak (layout) atau tampilan visual yang menarik</li>
+                    </ul>
+                </li>
+
+                <li>
+                    <h2 id="html20">Era Standarisasi : HTML 2.0 (1995)</h2>
+                    <h4> Kelebihan Utama</h4>
+                    <ul>
+                        <li>Standar Resmi Pertama: Menyediakan landasan stabil dan standar yang jelas bagi pengembangan selanjutnya.</li>
+                        <li>Menambahkan interaktivitas Dasar: Memperkenalkan elemen penting seperti formulir untuk mengumpulkan data pengguna, yang sebelumnya tidak ada.</li>
+                        <li>Dukungan Fitur Tambahan: Mulai mendukung penggunaan file dan peta gambar sisi-klien (*image maps*) (melalui eksistensi)</li>
+                    </ul>
+                    <h4> Kekurangan</h4>
+                    <ul>
+                        <li>Kontrol Tampilan Masih Minim: Meskipun lebih baik, masih sangat terbatas dalam hal kontrol layout dan desain visual</li>
+                        <li>Tidak Mendukung Skrip Tingkat Lanjut: Interaktivitas masih terbatas pada pengiriman data formulir, belum mendukung scripting interaktif seperti JavaScript.</li>
+                    </ul>
+                </li>
+
+                <li>
+                    <h2 id="html32">Era Presentasi : HTML 3.2 (1997)</h2>
+                    <h4> Kelebihan</h4>
+                    <ul>
+                        <li>Revolusi Tampilan. Mulai memperkenalkan elemen-elemen untuk mengatur layout, terutama **tabel**, yang banyak digunakan untuk menyusun tata letak halaman (bukan hanya data)</li>
+                    </ul>
+                    <h4> Kekurangan</h4>
+                    <ul>
+                        <li>Kekurangan: Mendorong campuran antara konten dan presentasi. Elemen markup visual seperti *font* dan atribut warna membuat kode menjadi rumit dan sulit dimaintain</li>
+                    </ul>
+                </li>
+
+                <li>
+                    <h2 id="html401">HTML 4.01 (1999)</h2>
+                    <h4> Kelebihan</h4>
+                    <ul>
+                        <li>Mendorong Pemisahan Konten dan Presentasi dengan keras melalui pengenalan **CSS**. Ini membuat kode HTML lebih bersih (fokus pada struktur) dan CSS fokus pada tampilan</li>
+                    </ul>
+                    <h4> Kekurangan</h4>
+                    <ul>
+                        <li>Untuk fungsi dinamis (interaktivitas kompleks), masih memerlukan dukungan eksternal (misalnya JavaScript) dan belum memiliki fitur bawaan untuk multimedia (masih butuh *plugin*)</li>
+                    </ul>
+                </li>
+
+                <li>
+                    <h2 id="xhtml">Era Pengembangan Web : XHTML (2000)</h2>
+                    <h4> Kelebihan</h4>
+                    <ul>
+                        <li>Sintaks lebih ketat (validasi XML) — dokumen XHTML harus *well-formed*, tag penutup wajib, atribut harus di-*quote*, dll. Hal ini membantu menjaga kualitas markup dan konsistensi.</li>
+                        <li>Kompatibel dengan alat-alat XML (*parser* XML, transformasi XSLT, integrasi dengan data XML lain seperti MathML / SVG) karena berbasis XML.</li>
+                        <li>Memaksa developer untuk lebih disiplin dalam struktur dokumen, memperkecil *error* ambigu di *browser*</li>
+                        <li>Memudahkan pertumbuhan ekosistem berbasis XML (pengolahan otomatis, transformasi)</li>
+                    </ul>
+                    <h4> Kekurangan</h4>
+                    <ul>
+                        <li>Aturan sintaks XML membuat kesalahan markup menyebabkan *error* fatal atau kegagalan *rendering*, tidak seperti HTML yang lebih toleran</li>
+                        <li>*Parsing* XML lebih berat dibanding *parsing* HTML dalam beberapa kasus</li>
+                        <li>Adopsi XHTML rendah karena banyak *developer* memilih fleksibilitas HTML biasa</li>
+                        <li>Konflik antara model *rendering* HTML yang toleran kesalahan dan model XML yang *fatal error*.</li>
+                        <li>Fitur HTML lama yang *deprecated* tidak diperbolehkan dalam mode XHTML *strict*, perlu migrasi markup.</li>
+                    </ul>
+                </li>
+
+                <li>
+                    <h2 id="html5">Era Aplikasi Web : HTML5 (2014 - Living Standard)</h2>
+                    <h4> Kelebihan Revolusioner: </h4>
+                    <ul>
+                        <li>Multimedia Native: Menghapus ketergantungan pada plugin (seperti Flash) dengan tag bawaan: audio dan video</li>
+                        <li>Semantik yang Lebih Kuat: Memperkenalkan elemen struktural yang informatif bagi browser dan SEO, seperti header, footer, section, article, dan nav </li>
+                        <li>Fitur Aplikasi Web (API): Menyediakan API modern, termasuk Geolocation (lokasi), Web Storage (penyimpanan lokal), WebSocket (komunikasi real-time), dan canvas (grafik 2D/3D)</li> 
+                        <li> Perpendekan Kode: Kode menjadi lebih ringkas dan ringan, serta mudah dipahami dan diingat</li>
+                    </ul>
+                    <h4> Kekurangan</h4>
+                    <ul>
+                        <li> Kompleksitas Implementasi: Jangkauan fitur dan API yang luas menjadikan proses pembelajaran dan implementasi menjadi lebih kompleks</li>
+                        <li> Kebutuhan Bahasa Pendukung: Untuk membuat website dinamis dan fungsional, tidak cukup hanya menggunakan HTML saja. Masih perlu bahasa pemrograman lain (seperti JavaScript/PHP/ASP) untuk memproses data dan logika</li>
+                        <li> Keamanan: Sebagai bahasa klien (client-side), HTML memiliki keamanan yang rentan dan lemah jika tidak dikombinasikan dengan validasi dan keamanan server-side yang kuat</li>
+                    </ul>
+                </li>
+
+                <li>
+                    <h2 id="referensi">Referensi</h2>
+                    <ul>
+                        <li> Kumar, H. (2018). Comparative Study Between HTML and HTML5: A Review. International Journal of Research, 5(2)</li>
+                        <li>Ruswiansari, M., & Rozi, N. F. (2018). Pengembangan Aplikasi Pembelajaran untuk Topik HTML5 Menggunakan Model User-Centered Design (UCD). Jurnal ELTIKOM, 2(1), 15–22</li>
+                        <li> Hendi Sama & Eric Hartanto. (2021). Studi Deskriptif Evolusi Website Dari HTML1 Sampai HTML5 Dan Pengaruhnya Terhadap Perancangan Dan Pengembangan Website. CoMBInES - Conference on Management, Business, Innovation, Education and Social Sciences, 1(1), 589–596</li>
+                        <li>World Wide Web Consortium (W3C). HTML5 Recommendation. (28 Oktober 2014, dan revisi selanjutnya).</li>
+                        <li>WHATWG (Web Hypertext Application Technology Working Group). HTML Living Standard. (Standar hidup yang terus diperbarui untuk HTML)</li>
+                        <li>Washington University. (2023). History of HTML. (Biasanya digunakan sebagai sumber pendukung historis)</li>
+                        <li><a href="https://www.w3schools.com/" target="_blank"> Belajar HTML melalui W3school</a> </li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </body>
+</html>
